@@ -14,7 +14,7 @@ To run this application, you need to have Python installed on your system. This 
 
 How to Run
 Clone or Download:
-Clone this repository or download the source code as a ZIP file.
+Clone this repository or download the source code file.
 
 Navigate to the Directory:
 Open your terminal or command prompt and go to the project directory.
